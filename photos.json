@@ -1,0 +1,15 @@
+{
+  "photos": [
+    "jim-001.jpg", "jim-002.jpg", "jim-003.jpg", "jim-004.jpg", "jim-005.jpg",
+    "jim-006.jpg", "jim-007.jpg", "jim-009.jpg", "jim-010.jpg", "jim-011.jpg",
+    "jim-012.jpg", "jim-013.jpg", "jim-014.jpg", "jim-015.jpg", "jim-016.jpg",
+    "jim-017.jpg", "jim-019.jpg", "jim-020.jpg", "jim-021.jpg", "jim-023.jpg",
+    "jim-024.jpg", "jim-025.jpg", "jim-026.jpg", "jim-028.jpg"
+  ],
+  "special": [
+    { "file": "jim-027.jpg", "month": 10, "day": 31, "msg": "Bouh ! Jim fantôme te souhaite Halloween." },
+    { "file": "jim-022.jpg", "rule": "thanksgiving", "msg": "Jim a trouvé la dinde. Joyeux Thanksgiving !" },
+    { "file": "jim-018.jpg", "month": 4, "day": 8, "msg": "Jim regarde l'éclipse, avec les lunettes !" },
+    { "file": "jim-008.jpg", "month": 8, "day": 26, "msg": "Jim est prêt pour le WagFest !" }
+  ]
+}
